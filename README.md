@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Njuke 👋
 
-<!--
-**njukethecreator/njukethecreator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Support & Cybersecurity** · B.S. Cybersecurity student at Western Governors University · Minnesota
 
-Here are some ideas to get you started:
+I troubleshoot technology for people and look for the patterns attackers leave behind. I work help desk support now and I'm building toward a **SOC Analyst** role through hands-on labs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔐 Projects
+
+| Project | What it does |
+|---|---|
+| [Brute-Force Login Detector](https://github.com/njukethecreator/brute-force-login-detector) | Python tool that detects brute-force and password-spraying attacks in Windows (Event IDs 4625/4624) and SSH logs |
+| [Phishing Email Analyzer](https://github.com/njukethecreator/phishing-email-analyzer) | Parses suspicious emails, checks SPF/DKIM/DMARC, extracts and defangs IOCs, and writes an incident report |
+
+### 🛠️ Skills
+
+- **Security:** log analysis, phishing triage, access management (MFA, password resets), malware remediation, patching
+- **Systems:** Windows 10/11, Microsoft 365, iOS/Android
+- **Networking:** Wi-Fi, VPN, firewall troubleshooting
+- **Languages:** Python, PowerShell, SQL, Java, C#
+
+### 📚 Currently
+
+- Working through my B.S. in Cybersecurity at WGU
+- Building home labs: SIEM, Active Directory, network traffic analysis
+
+### 📫 Contact
+
+📧 njukedinganyoh@gmail.com
