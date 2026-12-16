@@ -10,6 +10,7 @@ I troubleshoot technology for people and look for the patterns attackers leave b
 |---|---|
 | [Brute-Force Login Detector](https://github.com/njukethecreator/brute-force-login-detector) | Python tool that detects brute-force and password-spraying attacks in Windows (Event IDs 4625/4624) and SSH logs |
 | [Phishing Email Analyzer](https://github.com/njukethecreator/phishing-email-analyzer) | Parses suspicious emails, checks SPF/DKIM/DMARC, extracts and defangs IOCs, and writes an incident report |
+| [Windows Firewall Lab](https://github.com/njukethecreator/windows-firewall-lab) | Guided lab: finds open ports on Windows Server 2022 with nmap, then blocks HTTP, SSH, and SMB with Windows Defender Firewall rules |
 
 ### 🛠️ Skills
 
